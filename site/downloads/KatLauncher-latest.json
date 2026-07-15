@@ -1,0 +1,15 @@
+{
+    "schema":  1,
+    "channel":  "stable",
+    "version":  "1.2.2",
+    "published_at":  "2026-07-14T22:44:48Z",
+    "installer":  {
+                      "url":  "https://katlauncher.netlify.app/downloads/KatLauncher-Setup-1.2.2.exe",
+                      "size":  38625574,
+                      "sha256":  "8ebdb3a409b0340261ab619632d238266b301f13d9bf84806932714cfd5ab530"
+                  },
+    "notes":  {
+                  "es":  "Hotfix de Kat Social: los mensajes ya no se bloquean durante el refresco automático.",
+                  "en":  "Kat Social hotfix: messages are no longer blocked during automatic refresh."
+              }
+}
